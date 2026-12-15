@@ -1,3 +1,5 @@
+Live Link : https://krishnapriya609.github.io/planet_data/
+
 # Structuring Planet Data
 
 A simple and informative **Solar System Planet Data Table** created using HTML5 and CSS3 as part of the μLearn Web Development Internship.
